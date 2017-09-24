@@ -11,4 +11,6 @@ None 是NoneType資料型態的唯一值
 > >spam[-6],IndexError: list index out of range`
 ***
 串列的切片spam=[1:4]可取得串列中部分值,本例取值範圍從0~3足標的值,不含結尾足標的值
+***
+串列可以用"+"或"*"作運算,連接或複製,用"del"刪除個別或整個串列值
 
