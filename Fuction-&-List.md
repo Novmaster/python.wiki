@@ -22,3 +22,5 @@ None 是NoneType資料型態的唯一值
    print(i)`
 ***
 in 和 not in 運算子是判斷某個值是否在串列裡,用xxx (not )in 串列名[]表示 
+***
+串列可以多重指定值到多個變數,但變數的數目必須跟串列的長度一樣,如:cat=['fat','orange','loud'] size,color,disposition=cat
