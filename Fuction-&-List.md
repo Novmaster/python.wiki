@@ -24,3 +24,9 @@ None 是NoneType資料型態的唯一值
 in 和 not in 運算子是判斷某個值是否在串列裡,用xxx (not )in 串列名[]表示 
 ***
 串列可以多重指定值到多個變數,但變數的數目必須跟串列的長度一樣,如:cat=['fat','orange','loud'] size,color,disposition=cat
+***
+增強型陳述句:spam=spam+1等效於spam+=1,以此類推-*/%運算子操作
+***
+元組(tuple)是不可變資料型態的串列,用xxx=(1,'tuple',3)表示,用tuple可使Python得到比使用串列的程式還要更快
+***
+list()和tuple()可以交換資料型態,如tuple([])=()#將串列轉成元組,list(())=[]#將元組轉成串列
