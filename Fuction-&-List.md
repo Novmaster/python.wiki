@@ -30,3 +30,12 @@ in 和 not in 運算子是判斷某個值是否在串列裡,用xxx (not )in 串�
 元組(tuple)是不可變資料型態的串列,用xxx=(1,'tuple',3)表示,用tuple可使Python得到比使用串列的程式還要更快
 ***
 list()和tuple()可以交換資料型態,如tuple([])=()#將串列轉成元組,list(())=[]#將元組轉成串列
+***
+In the shell, you can't execute more than one statement at a time:
+ x = 5
+y = 6
+SyntaxError: multiple statements found while compiling a single statement
+>>> x = 5
+>>> y = 6
+>>>
+***
