@@ -39,3 +39,6 @@ SyntaxError: multiple statements found while compiling a single statement
 >>> y = 6
 >>>
 ***
+串列變數是儲存串列的"參照位置"而不是串列的值,故若令A串列=B串列,則A跟B的串列參照位置相同,值也一樣,函數呼叫傳入的串列參數及串列的參照位址
+***
+若要複製串列的直到不同參照位置,可使用串列的copy()模組
