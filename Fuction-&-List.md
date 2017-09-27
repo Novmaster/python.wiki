@@ -45,4 +45,4 @@ SyntaxError: multiple statements found while compiling a single statement
 ***
 元組(tuple)是用()表示,與串列不同之處在於其儲存的資料不能修改,但可以數個tuple可用'+'串接成單一tuple,若儲存的值只有1個時,用(50,)表示.
 ***
-就是字典和串列、元组在構建上有所不同。列表是方括號 []，元组是圓括號()，字典是花括號{}
+字典和串列、元组在構建上有所不同。列表是方括號 []，元组是圓括號()，字典是花括號{}
